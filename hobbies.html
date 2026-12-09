@@ -1,0 +1,93 @@
+<html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Abby | Hobbies</title>
+<link rel="icon" type="image/png" href="sakura.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<div id="live-timezone" style="text-align: center; padding: 5px 0; font-size: 0.9em;"></div>
+<div class="nav">
+<a class="logo" href="index.html">The World of Abby ♡</a>
+
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT ME</a>
+<a class="active" href="hobbies.html">HOBBIES</a>
+<a href="education.html">EDUCATION</a>
+<a href="experience.html">EXPERIENCE</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+</div></header>
+
+<section class="page-head">
+<p class="eyebrow">THINGS THAT I LOVE</p>
+<h1>My Hobbies & <span>Interests ♡</span></h1>
+<p>A few little things that make my days more enjoyable.</p>
+</section>
+
+<main class="wrap">
+<div class="center">
+<p class="eyebrow">MY FREE TIME</p>
+<h2>What I Enjoy Doing </h2>
+<p>Everyone has something they love doing. These are two activities I enjoy whenever I have some free time.</p>
+</div>
+
+<div class="hobby-grid">
+<article class="hobby-card">
+<img src="kdrama.jpeg" alt="Watching Korean dramas">
+<div class="hobby-content">
+<h2>Watching K-Dramas </h2>
+<p>I enjoy watching Korean dramas during my free time. I love following different storylines, getting to know the characters and experiencing the emotions in each drama. It is one of my favourite ways to relax after a busy day.</p>
+</div>
+</article>
+
+<article class="hobby-card">
+<img src="cook.jpeg" alt="Cooking food">
+<div class="hobby-content">
+<h2>Cooking </h2>
+<p>Cooking is another activity that I enjoy. I like preparing food, trying different recipes and learning how to make new dishes. It is enjoyable to experiment with ingredients and share the food I make with people around me.</p>
+</div>
+</article>
+</div>
+
+<div class="extra">
+<p>"A little time for the things I love makes life sweeter. ♡"</p>
+</div>
+</main>
+
+<footer>
+<p><strong>Thank you for exploring my interests ♡</strong></p>
+
+
+<p>This website is developed to fulfill individual assignment for IMD318</p>
+<p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
+</footer>
+
+<script>
+  function updateLiveTime() {
+    const now = new Date();
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZoneName: 'short'
+    };
+    document.getElementById('live-timezone').textContent = now.toLocaleString('en-US', options);
+  }
+  updateLiveTime();
+  setInterval(updateLiveTime, 1000);
+</script>
+</body>
+</html>

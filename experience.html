@@ -1,0 +1,247 @@
+<html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Abby | Experience</title>
+<link rel="icon" type="image/png" href="sakura.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div id="live-timezone" style="text-align: center; padding: 5px 0; font-size: 0.9em;"></div>
+<div class="nav">
+
+<a class="logo" href="index.html">The World of Abby ♡</a>
+
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT ME</a>
+<a href="hobbies.html">HOBBIES</a>
+<a href="education.html">EDUCATION</a>
+<a class="active" href="experience.html">EXPERIENCE</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+
+</div>
+</header>
+
+
+<section class="page-head">
+
+<p class="eyebrow">LEARNING THROUGH EXPERIENCE</p>
+
+<h1>My <span>Experiences ♡</span></h1>
+
+<p>Different experiences that help me learn, grow and become more confident.</p>
+
+</section>
+
+
+<main class="wrap">
+
+<div class="center">
+
+<p class="eyebrow">WHAT I HAVE LEARNED</p>
+
+<h2>My Working & Volunteer Experiences </h2>
+
+<p>
+Every experience gives me an opportunity to develop new skills,
+understand responsibilities and learn something valuable.
+</p>
+
+</div>
+
+
+<div class="experience">
+
+<article class="exp-card">
+
+
+
+<p class="eyebrow">WORK EXPERIENCE</p>
+
+<h2>Pustaka Negeri Sarawak</h2>
+
+<p><strong>Placement:</strong> Main Library</p>
+
+<p>
+During my experience at Pustaka Negeri Sarawak, I was placed
+in the Main Library, where I gained practical knowledge about
+library operations and daily activities.
+</p>
+
+<p>
+One of my tasks was arranging books on the shelves according
+to their reference numbers. This helped me understand the
+importance of proper book arrangement and how reference
+numbers make it easier to locate and retrieve books.
+</p>
+
+<p>
+I also had the opportunity to learn about the different
+departments within the Main Library. By joining activities
+and assisting where needed, I gained a better understanding
+of how the library operates and provides services to visitors.
+</p>
+
+<div class="activity">
+
+<h3>What I Learned</h3>
+
+<li> Arranging books according to their reference numbers.</li>
+<li> Understanding basic library operations.</li>
+<li> Learn about the functions of different library departments.</li>
+<li> Developing teamwork, communication and organisational skills.</li>
+
+</div>
+
+
+
+
+</article>
+
+<article class="exp-card">
+
+<p class="eyebrow">PERSONAL EXPERIENCE</p>
+
+<h2>Helping with Family Business</h2>
+
+<p>
+Helping with my family business has given me an opportunity
+to understand basic business activities and responsibilities.
+I get to experience the importance of being helpful,
+responsible and attentive when completing different tasks.
+</p>
+
+<p>
+Through this experience, I have learned to communicate with
+others, manage tasks and work carefully. It has also helped
+me become more independent and confident.
+</p>
+
+<div class="activity">
+
+<h3>What I Learned</h3>
+
+<ul type="disc">
+<li> Being responsible when completing assigned tasks.</li>
+<li> Communicating and interacting with others.</li>
+<li> Managing time and daily responsibilities.</li>
+<li> Becoming more independent and confident.</li>
+
+</div>
+
+
+
+</article>
+
+</div>
+
+
+<section class="volunteer">
+
+<p class="eyebrow">GIVING BACK TO THE COMMUNITY</p>
+
+<h2>My Volunteer Experiences </h2>
+
+<p>
+Besides my work experience, I also had the opportunity
+to participate as a volunteer in programmes organised
+by Pustaka Negeri Sarawak. These activities allowed me
+to gain experience in event assistance, teamwork and
+interacting with participants.
+</p>
+
+
+<div class="volunteer-item">
+
+<h3>Knowledge Camp 2.0</h3>
+
+<p>
+I participated as a committee member for Knowledge Camp 2.0.
+During the programme, I assisted the staff in managing
+activities and helping to look after the children.
+This experience allowed me to develop my communication,
+teamwork and responsibility skills while helping to ensure
+that the activities ran smoothly.
+</p>
+
+</div>
+
+
+<div class="volunteer-item">
+
+<h3>SCALF Day 2026</h3>
+<div class="experience-card">
+
+<p class="experience-place">
+Sarawak Children's Art & Literature Festival
+</p>
+
+
+<p>
+I volunteered during SCALF Day 2026, where I was assigned
+different responsibilities throughout the two-day event.
+On the first day, I served as an "Ask Me" volunteer, allowing
+visitors to approach me freely whenever they had questions
+or needed assistance about the festival.
+</p>
+
+<p>
+On the second day, I was responsible for welcoming visitors
+at the main entrance and placing SCALF stickers on them as
+they arrived. Through this experience, I improved my
+communication skills, confidence, and ability to interact
+with different people.
+</p>
+</div>
+
+
+</section>
+
+
+<div class="reflection">
+
+<p>"Every experience is a lesson that helps me grow. "</p>
+
+</div>
+
+</main>
+
+
+<footer>
+
+<p><strong>Growing through every experience ♡</strong></p>
+<p>This website is developed to fulfill individual assignment for IMD318</p>
+<p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
+
+</footer>
+
+<script>
+  function updateLiveTime() {
+    const now = new Date();
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZoneName: 'short'
+    };
+    document.getElementById('live-timezone').textContent = now.toLocaleString('en-US', options);
+  }
+  updateLiveTime();
+  setInterval(updateLiveTime, 1000);
+</script>
+
+</body>
+</html>

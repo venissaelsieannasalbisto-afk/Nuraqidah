@@ -1,0 +1,337 @@
+<html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Abby | About Me</title>
+<link rel="icon" type="image/png" href="sakura.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<header>
+<div id="live-timezone" style="text-align: center; padding: 5px 0; font-size: 0.9em;"></div>
+<div class="nav">
+<a class="logo" href="index.html">The World of Abby ♡ </a>
+
+
+<nav>
+<a href="index.html">HOME</a>
+<a class="active" href="about.html">ABOUT ME</a>
+<a href="hobbies.html">HOBBIES</a>
+<a href="education.html">EDUCATION</a>
+<a href="experience.html">EXPERIENCE</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+
+
+</div>
+</header>
+
+
+<!-- PAGE TITLE -->
+<section class="page-head">
+
+<p class="eyebrow">A LITTLE INTRODUCTION</p>
+
+<h1>
+Get to Know <span>Me ♡</span>
+</h1>
+
+<p>Every little detail makes me who I am.</p>
+
+</section>
+
+
+<!-- MAIN CONTENT -->
+<main class="wrap">
+
+<div class="about-grid">
+
+<!-- LEFT COLUMN: PHOTO SLIDESHOW -->
+<div class="about-photo-column">
+
+<p class="note"> ✧ A few little pictures of me ♡ ✧</p>
+
+<div class="photo-slider">
+
+<div class="photo-wrap" id="photo">
+
+<img
+id="aboutPhoto"
+src="abby.jpeg"
+alt="A photograph of me"
+draggable="false"
+>
+
+<div class="photo-caption">
+That's me! ♡
+</div>
+
+</div>
+
+<!-- PREVIOUS PHOTO -->
+<button
+class="slide-arrow prev"
+type="button"
+onclick="changePhoto(-1)"
+aria-label="Previous photo">
+&#10094;
+</button>
+
+<!-- NEXT PHOTO -->
+<button
+class="slide-arrow next"
+type="button"
+onclick="changePhoto(1)"
+aria-label="Next photo">
+&#10095;
+</button>
+
+<!-- SLIDESHOW DOTS -->
+<div class="photo-dots" id="photoDots"></div>
+
+</div>
+
+</div>
+<!-- END LEFT COLUMN -->
+
+
+<!-- RIGHT COLUMN: ABOUT ME -->
+<div class="about-info-column">
+
+<p class="eyebrow">HELLO THERE!</p>
+
+<h2>
+Hello, I'm<br>
+<span class="script">
+Nuraqidah Balqis!
+</span>
+</h2>
+
+<p>
+Welcome to my little corner of the internet!
+My name is Nuraqidah Balqis. I am a student
+who enjoys learning new things, exploring
+my interests and making beautiful memories
+along the way.
+</p>
+
+<p style="margin-top:15px">
+I would describe myself as a simple person
+who appreciates the little things in life.
+I enjoy spending time with people who are
+important to me, discovering new experiences
+and keeping special memories.
+</p>
+
+
+<!-- PERSONALITY TAGS -->
+<div class="tags">
+
+<span class="tag">Simple Girl </span>
+<span class="tag">K-Drama Lover</span>
+<span class="tag">Cat Lover</span>
+<span class="tag">Family Person</span>
+<span class="tag">Memory Keeper</span>
+
+</div>
+
+
+<!-- PERSONALITY BOX -->
+<div class="fact">
+
+<h3>A little about my personality</h3>
+
+<p>
+I enjoy calm moments, meaningful memories
+and trying things that bring happiness
+into my everyday life.
+</p>
+
+</div>
+
+
+<!-- WHAT I TREASURE BOX -->
+<div class="fact">
+
+<h3>What I treasure</h3>
+
+<p>
+My family, friends, personal growth
+and all the little moments that
+make life special.
+</p>
+
+</div>
+
+</div>
+<!-- END RIGHT COLUMN -->
+
+</div>
+<!-- END ABOUT GRID -->
+
+
+<!-- LAVENDER MUSIC PLAYER -->
+<section
+class="magic-player"
+aria-label="Abby's music player">
+
+<div class="magic-main">
+
+<!-- VINYL RECORD -->
+<div class="magic-disc" id="magicDisc">
+
+<div class="disc-center">
+♫
+</div>
+
+</div>
+
+
+<!-- SONG INFORMATION -->
+<div class="magic-song-info">
+
+<p class="magic-label">
+ABBY'S PLAYLIST 
+</p>
+
+<h3 id="songTitle">
+Cigarette Smoke
+</h3>
+
+<p id="songArtist">
+My Playlist
+</p>
+
+<span
+class="magic-mood"
+id="songMood">
+</span>
+
+</div>
+
+
+<!-- MUSIC CONTROLS -->
+<div class="magic-controls">
+
+<button
+id="previousSong"
+type="button"
+aria-label="Previous song">
+&#9198;
+</button>
+
+<button
+id="playPause"
+class="magic-play"
+type="button"
+aria-label="Play song">
+&#9654;
+</button>
+
+<button
+id="nextSong"
+type="button"
+aria-label="Next song">
+&#9197;
+</button>
+
+</div>
+
+</div>
+
+
+<!-- SONG PROGRESS BAR -->
+<div class="magic-progress">
+
+<span id="currentTime">
+0:00
+</span>
+
+<input
+type="range"
+id="songProgress"
+min="0"
+max="100"
+value="0"
+aria-label="Song progress"
+>
+
+<span id="songDuration">
+0:00
+</span>
+
+</div>
+
+<!-- AUDIO -->
+<audio
+id="musicAudio"
+preload="metadata">
+</audio>
+
+
+</section>
+
+<!-- END MUSIC PLAYER -->
+
+
+<!-- QUOTE -->
+<div class="quote">
+
+<p>
+"Enjoying the little things and
+making every moment count. ♡"
+</p>
+
+</div>
+
+</main>
+
+
+
+<footer>
+
+<p>
+<strong>
+Thank you for getting to know me ♡
+</strong>
+</p>
+
+<p>This website is developed to fulfill individual assignment for IMD318 </p>
+<p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
+
+</footer>
+
+
+
+<script src="about.js"></script>
+<script src="music.js"></script>
+<script>
+  function updateLiveTime() {
+    const now = new Date();
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZoneName: 'short'
+    };
+    document.getElementById('live-timezone').textContent = now.toLocaleString('en-US', options);
+  }
+  updateLiveTime();
+  setInterval(updateLiveTime, 1000);
+</script>
+
+
+
+</body>
+</html>

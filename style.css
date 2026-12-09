@@ -1,0 +1,1996 @@
+
+
+/* =================================
+   1. COLOUR PALETTE
+================================= */
+
+:root {
+    --cream: #FFF9F1;
+    --white: #FFFFFF;
+    --text: #514B49;
+    --muted: #887F7B;
+
+    --pink: #F3C9D2;
+    --lavender: #DCD2F2;
+    --mint: #D1E9D8;
+    --yellow: #F8E5A6;
+    --blue: #CDE3F2;
+    --peach: #F4C4AA;
+    --sage: #819B86;
+    --terracotta: #C98269;
+
+    --accent: #819B86;
+    --accent-light: #E5EFE3;
+    --accent-dark: #526D5B;
+}
+
+/* Individual page colours */
+
+body:has(nav a.active[href="index.html"]) {
+    --accent: #819B86;
+    --accent-light: #E5EFE3;
+    --accent-dark: #526D5B;
+}
+
+body:has(nav a.active[href="about.html"]) {
+    --accent: #A48CCB;
+    --accent-light: #EEE8F8;
+    --accent-dark: #78639E;
+}
+
+body:has(nav a.active[href="hobbies.html"]) {
+    --accent: #D58F79;
+    --accent-light: #FCEADF;
+    --accent-dark: #A86C58;
+}
+
+body:has(nav a.active[href="education.html"]) {
+    --accent: #739BB9;
+    --accent-light: #E5F0F7;
+    --accent-dark: #4E718D;
+}
+
+body:has(nav a.active[href="experience.html"]) {
+    --accent: #829B78;
+    --accent-light: #E9F0E3;
+    --accent-dark: #5C7355;
+}
+
+body:has(nav a.active[href="gallery.html"]) {
+    --accent: #CB879B;
+    --accent-light: #F8E8ED;
+    --accent-dark: #A5657C;
+}
+
+body:has(nav a.active[href="contact.html"]) {
+    --accent: #7399AD;
+    --accent-light: #E6F0F5;
+    --accent-dark: #4F7186;
+}
+
+/* =================================
+   2. BASIC SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.75;
+}
+
+img {
+    max-width: 100%;
+}
+
+.wrap {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.eyebrow {
+    color: var(--accent-dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 14px;
+}
+
+h1, h2, h3 {
+    color: var(--text);
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* =================================
+   3. NAVIGATION BAR
+================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,249,241,0.96);
+    border-bottom: 1px solid #EDE4D9;
+    backdrop-filter: blur(12px);
+    padding: 17px 6%;
+}
+
+.nav {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--accent-dark);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--accent-dark);
+}
+
+nav a.active {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 5px;
+}
+
+.menu {
+    display: none;
+    border: none;
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    padding: 7px 13px;
+    border-radius: 10px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* =================================
+   4. HOMEPAGE 
+================================= */
+
+.hero {
+    min-height: 590px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 65px;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 23px;
+}
+
+.hero h1 span {
+    color: #B17F9D;
+    font-style: italic;
+}
+
+.hero p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 510px;
+    margin-bottom: 27px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--accent-dark);
+    color: white;
+    padding: 13px 26px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #B17F9D;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px #514B4920;
+}
+
+.hero-photo {
+    background: var(--yellow);
+    padding: 15px;
+    border-radius: 12px;
+    transform: rotate(3deg);
+    box-shadow: 0 12px 25px #514B4920;
+    max-width: 370px;
+    justify-self: center;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+/* =================================
+   5. HOMEPAGE INTRO & CARDS
+================================= */
+
+.intro {
+    background: linear-gradient(
+        120deg,
+        #FCEBF0,
+        #F0EAFB,
+        #E7F2E8,
+        #FFF2D5
+    );
+    width: 100%;
+    max-width: 100%;
+    padding: 85px 7%;
+}
+
+.center {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 45px;
+}
+
+.center h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.center p:not(.eyebrow) {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.cards {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    display: block;
+    background: white;
+    color: var(--text);
+    text-decoration: none;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #EEE7DF;
+    border-top: 5px solid var(--pink);
+    box-shadow: 0 5px 20px #514B490B;
+    transition: 0.3s;
+}
+
+.card:nth-child(2) { border-top-color: var(--lavender); }
+.card:nth-child(3) { border-top-color: var(--yellow); }
+.card:nth-child(4) { border-top-color: var(--mint); }
+.card:nth-child(5) { border-top-color: var(--blue); }
+.card:nth-child(6) { border-top-color: var(--peach); }
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 13px 25px #514B4918;
+}
+
+.symbol {
+    width: 50px;
+    height: 50px;
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    font-size: 23px;
+    margin-bottom: 17px;
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =================================
+   6. OTHER PAGE HEADINGS
+================================= */
+
+.page-head {
+    background:
+        radial-gradient(circle at 12% 25%, #FFFFFFA0 0 5%, transparent 5.5%),
+        radial-gradient(circle at 88% 70%, #FFFFFF90 0 7%, transparent 7.5%),
+        var(--accent-light);
+    text-align: center;
+    padding: 85px 20px 80px;
+    border-bottom: 1px solid #FFFFFF;
+}
+
+.page-head h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    margin-bottom: 13px;
+}
+
+.page-head h1 span {
+    color: var(--accent-dark);
+    font-style: italic;
+}
+
+.page-head > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* =================================
+   7. ABOUT ME PAGE
+================================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 65px;
+    align-items: center;
+    padding-top: 65px;
+}
+
+.photo-wrap {
+    background: white;
+    padding: 15px 15px 48px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px #514B4920;
+    transform: rotate(-3deg);
+    cursor: grab;
+    touch-action: pan-y;
+    transition: box-shadow 0.3s;
+    user-select: none;
+}
+
+.photo-wrap:active {
+    cursor: grabbing;
+}
+
+.photo-wrap img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-caption {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 10px;
+    color: var(--accent-dark);
+}
+
+.note {
+    font-family: 'Caveat', cursive;
+    font-size: 19px;
+    text-align: center;
+    color: var(--accent-dark);
+    margin-top: 20px;
+}
+
+.about-grid h2 {
+    font-size: 37px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.script {
+    color: var(--accent-dark);
+    font-family: 'Caveat', cursive;
+    font-size: 46px;
+}
+
+.about-grid > div:last-child > p:not(.eyebrow) {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 22px 0;
+}
+
+.tag {
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    border-radius: 30px;
+    padding: 7px 14px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.fact {
+    background: white;
+    border-left: 4px solid var(--accent);
+    padding: 18px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 4px 15px #514B4909;
+}
+
+.fact h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.fact p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.quote,
+.extra,
+.closing,
+.reflection,
+.end-note {
+    background: var(--accent-light);
+    border-radius: 15px;
+    padding: 28px;
+    text-align: center;
+    margin: 55px 0 20px;
+}
+
+.quote p,
+.extra p,
+.closing p,
+.reflection p,
+.end-note p {
+    font-family: 'Caveat', cursive;
+    color: var(--accent-dark);
+    font-size: 27px;
+}
+
+/* =================================
+   8. HOBBIES PAGE
+================================= */
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.hobby-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 7px 25px #514B4910;
+    border: 1px solid #EEE7DF;
+    transition: 0.3s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px #514B4920;
+}
+
+.hobby-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.hobby-content {
+    padding: 27px;
+}
+
+.label {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.hobby-content h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.hobby-content p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =================================
+   9. EDUCATION PAGE
+================================= */
+
+.timeline {
+    max-width: 850px;
+    margin: 50px auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 16px;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    background: var(--accent);
+    border-radius: 5px;
+}
+
+.edu-item {
+    position: relative;
+    padding-left: 55px;
+    margin-bottom: 35px;
+}
+
+.dot {
+    position: absolute;
+    left: 5px;
+    top: 25px;
+    width: 25px;
+    height: 25px;
+    background: var(--accent);
+    border: 5px solid var(--accent-light);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.edu-card {
+    background: white;
+    border-radius: 16px;
+    padding: 27px 30px;
+    border: 1px solid #EEE7DF;
+    box-shadow: 0 6px 20px #514B490C;
+    transition: 0.3s;
+}
+
+.edu-card:hover {
+    transform: translateX(6px);
+    box-shadow: 0 10px 25px #514B4918;
+}
+
+.year {
+    display: inline-block;
+    color: var(--accent-dark);
+    background: var(--accent-light);
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.edu-card h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.edu-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 7px;
+}
+
+/* =================================
+   10. EXPERIENCE PAGE
+================================= */
+
+.experience {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.exp-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #EEE7DF;
+    border-top: 5px solid var(--accent);
+    box-shadow: 0 7px 20px #514B490C;
+}
+
+.exp-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-light);
+    border-radius: 16px;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.exp-card h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.exp-card > p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.exp-card strong {
+    color: var(--text);
+}
+
+.activity {
+    background: var(--accent-light);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 22px;
+}
+
+.activity h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.activity p {
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.skills span {
+    background: #F7F1E9;
+    color: #786F67;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* VOLUNTEER */
+
+.volunteer {
+    background: var(--accent-light);
+    border-radius: 20px;
+    padding: 40px;
+    margin-top: 55px;
+}
+
+.volunteer > h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.volunteer > p:not(.eyebrow) {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.volunteer-item {
+    background: white;
+    padding: 23px;
+    border-radius: 13px;
+    margin-top: 18px;
+    box-shadow: 0 4px 15px #514B4908;
+}
+
+.volunteer-item h3 {
+    color: var(--accent-dark);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.volunteer-item p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.experience-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.experience-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.experience-place {
+    color: var(--accent-dark) !important;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+/* =================================
+   11. GALLERY PAGE
+================================= */
+
+.gallery-title {
+    margin: 45px 0 22px;
+}
+
+.gallery-title h2 {
+    font-size: 28px;
+    color: var(--accent-dark);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px 12px 20px;
+    border-radius: 7px;
+    box-shadow: 0 7px 22px #514B4918;
+    transition: 0.3s;
+}
+
+.photo-card:nth-child(odd) {
+    transform: rotate(-1.5deg);
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-7px) rotate(0);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+}
+
+.photo-card p {
+    font-family: 'Caveat', cursive;
+    text-align: center;
+    font-size: 22px;
+    color: var(--accent-dark);
+    padding-top: 12px;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 20px;
+}
+
+.memory-card {
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 7px 22px #514B4910;
+    border: 1px solid #EEE7DF;
+    transition: 0.3s;
+}
+
+.memory-card:hover {
+    transform: translateY(-7px);
+}
+
+.memory-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.memory-copy {
+    padding: 23px;
+}
+
+.memory-copy h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.memory-copy p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =================================
+   12. CONTACT PAGE
+================================= */
+
+.handwriting {
+    font-family: 'Caveat', cursive;
+    font-size: 28px;
+    color: var(--accent-dark);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 23px;
+    max-width: 900px;
+    margin: 40px auto 70px;
+}
+
+.contact-card {
+    background: white;
+    border: 1px solid #EEE7DF;
+    border-top: 5px solid var(--accent);
+    border-radius: 17px;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 6px 20px #514B490C;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px #514B4918;
+}
+
+.contact-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-light);
+    border-radius: 18px;
+    font-size: 26px;
+}
+
+.contact-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.contact-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.contact-card a {
+    color: var(--accent-dark);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+/* MESSAGE FORM */
+
+.message-section {
+    background: linear-gradient(
+        120deg,
+        #EAF1F7,
+        #F0EAF9,
+        #FCEBF0
+    );
+    padding: 75px 20px;
+}
+
+.message-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.message-box {
+    background: white;
+    padding: 38px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #514B4912;
+}
+
+.message-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.message-box label {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.message-box input,
+.message-box textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #E9E1DC;
+    border-radius: 10px;
+    background: #FFFCF8;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.message-box input:focus,
+.message-box textarea:focus {
+    border-color: #A48CCB;
+    box-shadow: 0 0 0 3px #DCD2F250;
+}
+
+.message-box textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.send-button {
+    background: var(--accent-dark);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-button:hover {
+    background: #A48CCB;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   13. FOOTER - ALL PAGES
+================================= */
+
+footer {
+    background: #FFF5E9;
+    border-top: 4px solid var(--pink);
+    text-align: center;
+    padding: 43px 20px 28px;
+    margin-top: 65px;
+}
+
+footer strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #526A60;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin: 22px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #88766F;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--accent-dark);
+}
+
+footer p {
+    color: #978B82;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* =================================
+   14. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1000px) {
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+    .hero {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 16px 6%;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        padding: 25px;
+        flex-direction: column;
+        gap: 20px;
+        box-shadow: 0 10px 20px #514B4915;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero p:not(.eyebrow) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-photo {
+        width: 75%;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+        margin: auto;
+        gap: 45px;
+    }
+
+    .photo-wrap {
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .experience {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .wrap {
+        width: 90%;
+    }
+
+    section {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-photo {
+        width: 85%;
+    }
+
+    .hero-photo img {
+        height: 350px;
+    }
+
+    .page-head {
+        padding: 65px 20px;
+    }
+
+    .page-head h1 {
+        font-size: 36px;
+    }
+
+    .cards,
+    .hobby-grid,
+    .gallery-grid,
+    .memory-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .center h2 {
+        font-size: 30px;
+    }
+
+    .about-grid h2 {
+        font-size: 31px;
+    }
+
+    .script {
+        font-size: 39px;
+    }
+
+    .photo-wrap img {
+        height: 350px;
+    }
+
+    .edu-item {
+        padding-left: 43px;
+    }
+
+    .edu-card {
+        padding: 22px;
+    }
+
+    .edu-card h2 {
+        font-size: 18px;
+    }
+
+    .volunteer {
+        padding: 25px 18px;
+    }
+
+    .message-box {
+        padding: 25px 18px;
+    }
+
+    .footer-links {
+        gap: 13px;
+    }
+
+    footer {
+        padding: 35px 15px;
+    }
+}
+
+
+/* ============================
+   ABOUT ME PHOTO SLIDESHOW
+============================ */
+
+.photo-slider {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 35px 35px;
+}
+
+/* Polaroid photo */
+.photo-slider .photo-wrap {
+    position: relative;
+    width: 100%;
+    transform: rotate(-3deg);
+    transition: transform 0.3s ease;
+}
+
+/* All pictures same size */
+.photo-slider .photo-wrap img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+/* Arrow buttons */
+.slide-arrow {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    width: 43px;
+    height: 43px;
+    border: none;
+    border-radius: 50%;
+    background: #b69bdf;
+    color: white;
+    font-size: 21px;
+    cursor: pointer;
+    z-index: 5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.slide-arrow:hover {
+    background: #8e70c1;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.slide-arrow.prev {
+    left: 0;
+}
+
+.slide-arrow.next {
+    right: 0;
+}
+
+/* Dots below photo */
+.photo-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.photo-dot {
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #ddd2ed;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.photo-dot.active {
+    background: #9471c6;
+    width: 28px;
+    border-radius: 20px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .photo-slider {
+        padding: 0 28px 30px;
+    }
+
+    .photo-slider .photo-wrap img {
+        height: 350px;
+    }
+
+    .slide-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
+    }
+
+}
+
+
+
+
+/* =====================================
+   ABBY'S LAVENDER MINI MUSIC PLAYER
+===================================== */
+
+.about-grid {
+    align-items: start;
+}
+
+.about-grid > div {
+    min-width: 0;
+}
+
+.magic-player {
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    margin: 32px auto 26px;
+    padding: 18px 28px;
+    background: linear-gradient(
+        120deg,
+        #f0e6f8,
+        #e7d9f3,
+        #f9eaf3
+    );
+    border: 1px solid #e0cdec;
+    border-radius: 20px;
+    color: #604779;
+    box-shadow: 0 5px 18px rgba(128, 92, 160, 0.08);
+}
+
+/* HORIZONTAL ARRANGEMENT */
+
+.magic-main {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+/* SMALL VINYL */
+
+.magic-disc {
+    flex-shrink: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        circle,
+        #6e5b80 0px,
+        #6e5b80 4px,
+        #8c78a1 5px,
+        #6e5b80 7px
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: recordSpin 6s linear infinite;
+    animation-play-state: paused;
+}
+
+.magic-disc.playing {
+    animation-play-state: running;
+}
+
+.disc-center {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f5c6df;
+    color: #654d7c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+@keyframes recordSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* SONG DETAILS */
+
+.magic-song-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.magic-label {
+    color: #9a77b6 !important;
+    font-size: 10px !important;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    margin: 0 0 5px !important;
+}
+
+.magic-song-info h3 {
+    color: #5c4475 !important;
+    font-size: 19px;
+    margin: 0 0 3px;
+    line-height: 1.2;
+}
+
+.magic-song-info > p {
+    color: #89729d;
+    font-size: 12px;
+    margin: 0;
+}
+
+.magic-mood {
+    display: inline-block;
+    margin-top: 5px;
+    color: #9974b1;
+    background: transparent;
+    padding: 0;
+    font-size: 11px;
+}
+
+/* PLAYBACK CONTROLS */
+
+.magic-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 0;
+}
+
+.magic-controls button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #75588e;
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.magic-controls button:hover {
+    transform: scale(1.1);
+}
+
+.magic-controls .magic-play {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #a987c5;
+    color: white;
+    font-size: 19px;
+    box-shadow: 0 3px 8px rgba(125, 85, 160, 0.15);
+}
+
+.magic-controls .magic-play:hover {
+    background: #9671b7;
+}
+
+/* PROGRESS BAR */
+
+.magic-progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.magic-progress span {
+    color: #8d78a1;
+    font-size: 10px;
+    font-variant-numeric: tabular-nums;
+}
+
+#songProgress {
+    flex: 1;
+    min-width: 0;
+    height: 4px;
+    accent-color: #a987c5;
+    cursor: pointer;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 600px) {
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .magic-player {
+        padding: 16px;
+        margin-top: 24px;
+    }
+
+    .magic-main {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .magic-disc {
+        width: 55px;
+        height: 55px;
+    }
+
+    .magic-song-info h3 {
+        font-size: 16px;
+    }
+
+    .magic-controls {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* ABOUT ME LAYOUT ARRANGEMENT */
+
+.about-grid {
+    align-items: start;
+}
+
+.about-photo-column,
+.about-info-column {
+    min-width: 0;
+}
+
+/* NOTE ABOVE PHOTO */
+
+.about-photo-column .note {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* PHOTO SLIDESHOW */
+
+.about-photo-column .photo-slider {
+    margin: 0 auto;
+}
+
+/* MUSIC PLAYER BELOW BOTH COLUMNS */
+
+.wrap > .magic-player {
+    width: 100%;
+    margin-top: 35px;
+    margin-bottom: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+
+
+/* ==========================================
+   ABBY'S COLORFUL DREAMY MUSIC MAGIC ♡
+   AURORA + SPARKS + PASTEL POLAROID
+   NO POLAROID GLOW
+========================================== */
+
+/* ==========================================
+1. COLORFUL AURORA BACKGROUND 
+========================================== */
+
+body.music-playing {
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(189, 155, 255, 0.52),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 85% 30%,
+            rgba(148, 215, 255, 0.46),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 30% 85%,
+            rgba(170, 237, 205, 0.43),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 80% 80%,
+            rgba(255, 199, 157, 0.42),
+            transparent 55%
+        ),
+        #fffaf7;
+
+    background-size: 190% 190%;
+    animation: colorfulAurora 9s ease-in-out infinite;
+}
+
+@keyframes colorfulAurora {
+    0%, 100% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+}
+
+/* =====================================
+2. COLORFUL PASTEL WAVES
+  =====================================/* 
+
+body.music-playing .page-head {
+    background: linear-gradient(
+        115deg,
+        #dfc6ff,
+        #bde6ff,
+        #c6f1dc,
+        #ffe6b8,
+        #ffd4e6,
+        #dfc6ff
+    );
+
+    background-size: 400% 400%;
+    animation: colorfulPastelWave 8s ease infinite;
+}
+
+@keyframes colorfulPastelWave {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* =====================================
+3. PASTEL POLAROID WITHOUT GLOW 
+  =====================================/* 
+
+
+body.music-playing .photo-wrap {
+
+    /* Change the frame colors only */
+    animation: polaroidPastelColors 9s ease-in-out infinite;
+
+    /* Natural shadow, not a glowing halo */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+@keyframes polaroidPastelColors {
+
+    0%, 100% {
+        background-color: #f0e1ff;
+    }
+
+    25% {
+        background-color: #dcefff;
+    }
+
+    50% {
+        background-color: #ddf7e8;
+    }
+
+    75% {
+        background-color: #ffe7d6;
+    }
+}
+
+/* Keep the actual photograph unchanged */
+
+body.music-playing .photo-wrap img {
+    filter: none;
+}
+
+/* =====================================
+ 4. COLORFUL PERSONALITY CARD GLOW
+  =====================================/* 
+ 
+
+body.music-playing .fact {
+    background: rgba(255, 253, 255, 0.97);
+    animation: pastelCardGlow 5s ease-in-out infinite;
+}
+
+@keyframes pastelCardGlow {
+
+    0%, 100% {
+        box-shadow:
+            0 0 0 2px rgba(195, 155, 245, 0.45),
+            0 0 25px rgba(195, 155, 245, 0.25);
+    }
+
+    33% {
+        box-shadow:
+            0 0 0 2px rgba(145, 210, 245, 0.55),
+            0 0 30px rgba(145, 210, 245, 0.32);
+    }
+
+    66% {
+        box-shadow:
+            0 0 0 2px rgba(160, 225, 190, 0.55),
+            0 0 30px rgba(160, 225, 190, 0.32);
+    }
+}
+
+
+/* =====================================
+5. MUSIC PLAYER GLOW 
+  =====================================/* 
+
+body.music-playing .magic-player {
+    animation: colorfulPlayerGlow 4s ease-in-out infinite;
+}
+
+@keyframes colorfulPlayerGlow {
+
+    0%, 100% {
+        box-shadow:
+            0 0 0 2px rgba(190, 145, 245, 0.5),
+            0 0 30px rgba(190, 145, 245, 0.3);
+    }
+
+    50% {
+        box-shadow:
+            0 0 0 3px rgba(145, 215, 245, 0.65),
+            0 0 45px rgba(145, 215, 245, 0.4);
+    }
+}
+
+
+/* 6. COLORFUL QUOTE GLOW */
+
+body.music-playing .quote {
+    animation: colorfulQuoteGlow 5s ease-in-out infinite;
+}
+
+@keyframes colorfulQuoteGlow {
+
+    0%, 100% {
+        box-shadow:
+            0 0 20px rgba(190, 145, 245, 0.18);
+    }
+
+    50% {
+        box-shadow:
+            0 0 38px rgba(145, 215, 245, 0.4);
+    }
+}
+
+/* =====================================
+ 7. MOVING BLINK-BLINK SPARKS 
+  =====================================/* 
+
+
+.dreamy-sparkles {
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+    overflow: hidden;
+
+    z-index: 5;
+}
+
+.dreamy-star {
+    position: absolute;
+    opacity: 0;
+    line-height: 1;
+
+    text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.95),
+        0 0 12px currentColor,
+        0 0 20px currentColor;
+
+    animation: magicSparkBlink ease-in-out forwards;
+}
+
+@keyframes magicSparkBlink {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.3) rotate(-20deg);
+    }
+
+    35% {
+        opacity: 1;
+        transform: scale(1.3) rotate(10deg);
+    }
+
+    65% {
+        opacity: 0.85;
+        transform: scale(1) rotate(25deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(0.2) rotate(45deg);
+    }
+}
+
+/* =====================================
+8. KEEP TEXT READABLE
+  =====================================/* 
+
+body.music-playing .about-info-column,
+body.music-playing .magic-song-info,
+body.music-playing .quote p {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =====================================
+ 9. REDUCED MOTION 
+  =====================================/* 
+
+@media (prefers-reduced-motion: reduce) {
+
+    body.music-playing,
+    body.music-playing .page-head,
+    body.music-playing .photo-wrap,
+    body.music-playing .fact,
+    body.music-playing .magic-player,
+    body.music-playing .quote {
+        animation: none;
+    }
+
+    .dreamy-star {
+        animation: none;
+        display: none;
+    }
+}
+
+
+
+/* =====================================
+   ABBY'S CAT VIDEO SECTION ♡
+===================================== */
+
+.cat-video-section {
+    text-align: center;
+    margin: 65px auto 50px;
+    padding: 45px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #fff1f5,
+        #f2eaff,
+        #fff8ed
+    );
+
+    border-radius: 25px;
+}
+
+.cat-video-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #82649b;
+    margin-bottom: 12px;
+}
+
+.cat-video-intro {
+    font-size: 13px;
+    color: #8b7b8e;
+    margin-bottom: 30px;
+}
+
+.cat-video-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 14px;
+
+    background: #fffdfc;
+    border: 2px solid #e8ccef;
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 25px rgba(150, 110, 170, 0.13);
+}
+
+.cat-video-frame {
+    overflow: hidden;
+    border-radius: 14px;
+    background: #eee5f4;
+}
+
+.cat-video-frame video {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    object-fit: contain;
+    background: #eee5f4;
+}
+
+.cat-video-caption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 16px 10px 5px;
+}
+
+.cat-video-caption p {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+    color: #9777ad;
+}
+
+.cat-video-caption span {
+    font-size: 19px;
+}
+
+.cat-video-note {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    color: #b18aa8;
+    margin-top: 22px;
+}
+
+@media (max-width: 600px) {
+
+    .cat-video-section {
+        padding: 30px 15px;
+        margin-top: 45px;
+    }
+
+    .cat-video-section h2 {
+        font-size: 25px;
+    }
+
+    .cat-video-card {
+        padding: 9px;
+    }
+
+    .cat-video-caption p {
+        font-size: 21px;
+    }
+}
+@media (min-width: 1000px) {
+    body:has(nav a.active[href="about.html"]) > header {
+        zoom: 1.11;
+    }
+}
+

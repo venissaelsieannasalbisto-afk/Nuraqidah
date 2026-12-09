@@ -1,0 +1,178 @@
+<html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="sakura.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Abby | Contact</title>
+<link rel="icon" type="image/png" href="sakura.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<div id="live-timezone" style="text-align: center; padding: 5px 0; font-size: 0.9em;"></div>
+
+<div class="nav">
+<a class="logo" href="index.html">The World of Abby ♡</a>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT ME</a>
+<a href="hobbies.html">HOBBIES</a>
+<a href="education.html">EDUCATION</a>
+<a href="experience.html">EXPERIENCE</a>
+<a href="gallery.html">GALLERY</a>
+<a class="active" href="contact.html">CONTACT</a>
+</nav>
+
+</div>
+</header>
+
+
+<!-- PAGE HEADING -->
+
+<section class="page-head">
+
+<p class="eyebrow">LET'S KEEP IN TOUCH</p>
+
+<h1>Contact <span>Me ♡</span></h1>
+
+</section>
+
+
+<!-- CONTACT INFORMATION -->
+
+<main class="wrap">
+<div class="center">
+<div class="handwriting">FIND ME HERE!</div>
+
+
+<div class="contact-grid">
+
+<!-- EMAIL -->
+
+<div class="contact-card">
+
+<div class="contact-icon">
+<i class="fa-solid fa-envelope"></i>
+</div>
+
+<h3>Email Address</h3>
+
+<p>Send me an email anytime.</p>
+
+<a href="mailto:nuraqidahbalqis@email.com">
+nuraqidahbalqis@email.com
+</a>
+
+</div>
+
+
+<!-- PHONE -->
+
+<div class="contact-card">
+
+<div class="contact-icon">
+<i class="fa-solid fa-phone"></i>
+</div>
+
+<h3>Phone Number</h3>
+
+<p>Feel free to contact me.</p>
+
+<a href="tel:+60125222305">
++60125222305
+</a>
+
+</div>
+
+
+<!-- INSTAGRAM -->
+
+<div class="contact-card">
+
+<div class="contact-icon">
+<i class="fa-brands fa-instagram"></i>
+</div>
+
+
+
+<h3>Instagram</h3>
+
+<p>Follow me and see more of my little moments.</p>
+
+<a href="https://www.instagram.com/nuraqidahbalqis/"
+target="_blank" rel="noopener noreferrer">
+@nuraqidahbalqis
+</a>
+
+</div>
+
+
+<!-- FACEBOOK -->
+
+<div class="contact-card">
+
+<div class="contact-icon">
+<i class="fa-brands fa-facebook-f"></i>
+</div>
+
+<h3>Facebook</h3>
+
+<p>You can also connect with me through Facebook.</p>
+
+<a href=https://www.facebook.com/share/1FQN2VNnL9/?mibextid=wwXIfr>
+Visit My Facebook
+</a>
+
+</div>
+
+</div>
+
+</main>
+
+
+
+<div class="handwriting">
+Thank you for stopping by! 
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p> <strong>Thank you for being part of my little world ♡</strong>
+<p>This website is developed to fulfill individual assignment for IMD318</p>
+<p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
+
+</footer>
+
+<script>
+  function updateLiveTime() {
+    const now = new Date();
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZoneName: 'short'
+    };
+    document.getElementById('live-timezone').textContent = now.toLocaleString('en-US', options);
+  }
+  updateLiveTime();
+  setInterval(updateLiveTime, 1000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Abby | Gallery</title>
+<link rel="icon" type="image/png" href="sakura.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div id="live-timezone" style="text-align: center; padding: 5px 0; font-size: 0.9em;"></div>
+<div class="nav">
+
+<a class="logo" href="index.html">The World of Abby ♡</a>
+
+
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT ME</a>
+<a href="hobbies.html">HOBBIES</a>
+<a href="education.html">EDUCATION</a>
+<a href="experience.html">EXPERIENCE</a>
+<a class="active" href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+
+</div>
+</header>
+
+
+<!-- PAGE INTRODUCTION -->
+
+<section class="page-head">
+
+<p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+
+<h1>My Memory <span>Gallery ♡</span></h1>
+
+<p>A collection of moments and people that make my life special.</p>
+
+</section>
+
+
+<!-- MAIN GALLERY -->
+
+<main class="wrap">
+
+<div class="center">
+
+<p class="eyebrow">MY CAMERA ROLL</p>
+
+<h2>Memories I Treasure </h2>
+
+<p>
+Some moments are too precious to forget.
+Here are a few memories that I would love to keep forever.
+</p>
+
+</div>
+
+
+<!-- FRIENDS -->
+
+<div class="gallery-title">
+<h2>Cherished Memories</h2>
+</div>
+
+<div class="gallery-grid">
+
+<div class="photo-card">
+
+<img src="trio.jpeg" alt="A memory with my friends">
+
+<p>Trio Gangg</p>
+
+</div>
+
+<div class="photo-card">
+
+<img src="classmates.jpeg" alt="A memory with my classmates">
+
+<p>Classmate</p>
+
+</div>
+
+<div class="photo-card">
+
+<img src="ok.jpeg" alt="Another memory with friends">
+
+<p>Bestieeeee</p>
+
+</div>
+
+</div>
+
+
+<!-- FAMILY AND CAT -->
+
+<div class="gallery-title">
+<h2>My Family and cat</h2>
+</div>
+
+<div class="memory-grid">
+
+<article class="memory-card">
+
+<img src="abbyfam.jpeg" alt="A special memory with my family">
+
+<div class="memory-copy">
+
+<h3>My Top 1 Supporter </h3>
+
+<p>
+Family is one of the most important parts of my life.
+They are my source of love, happiness and support.
+I treasure every moment spent with them.
+</p>
+
+</div>
+
+</article>
+
+
+<article class="memory-card">
+
+<img src="bulan.jpeg" alt="My cat">
+
+<div class="memory-copy">
+
+<h3>My Cat </h3>
+
+<p>
+A little bundle of happiness that makes my days brighter.
+I love the adorable moments and the happiness my cat brings into my life.
+</p>
+
+</div>
+
+</article>
+
+</div>
+
+
+<section class="cat-video-section">
+
+<p class="eyebrow">BULAN DIARY <3 </p>
+
+<p class="cat-video-intro">Here's a little memory of my adorable fur baby! </p>
+
+<div class="cat-video-card">
+
+<div class="cat-video-frame">
+
+<video controls playsinline style="width: 100%; max-width: 600px;">
+<source src="bulangemok.mp4" type="video/mp4">
+Your browser does not support this video.
+</video>
+
+
+
+</div>
+
+<div class="cat-video-caption">
+
+<p>Bulan being adorable ♡</p>
+
+</div>
+
+</section>
+
+
+
+
+<div class="end-note">
+
+<p>
+"Collect moments, keep memories and cherish the people you love. ♡"
+</p>
+
+</div>
+
+</main>
+
+
+
+
+<footer>
+
+<p><strong>Thank you for being part of my little world ♡</strong></p>
+<p>This website is developed to fulfill individual assignment for IMD318</p>
+<p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
+
+</footer>
+
+<script>
+  function updateLiveTime() {
+    const now = new Date();
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZoneName: 'short'
+    };
+    document.getElementById('live-timezone').textContent = now.toLocaleString('en-US', options);
+  }
+  updateLiveTime();
+  setInterval(updateLiveTime, 1000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Abby  | Home</title>
+<link rel="icon" type="image/png" href="sakura.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<div id="live-timezone" style="text-align: center; padding: 5px 0; font-size: 0.9em;"></div>
+
+<div class="nav">
+<a class="logo" href="index.html">Welcome to My Page</a>
+
+<nav>
+<a class="active" href="index.html">HOME</a>
+<a href="about.html">ABOUT ME</a>
+<a href="hobbies.html">HOBBIES</a>
+<a href="education.html">EDUCATION</a>
+<a href="experience.html">EXPERIENCE</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="wrap hero">
+<div>
+<p class="eyebrow">✧ WELCOME TO MY LITTLE WORLD ✧</p>
+<h1>The World of<br><span>Nuraqidah Balqis ♡</span></h1>
+<p>A little website about my life, interests, education, experiences and the memories that I treasure. Come and explore my world!</p>
+<a class="btn" href="about.html">GET TO KNOW ME →</a>
+</div>
+<div class="hero-photo">
+<img src="pretty.jpeg" alt="My photograph">
+</div>
+
+</main>
+
+<footer>
+<p><strong>♡ Enjoy Every Moment ♡</strong></p>
+</div>
+
+<p>This website is developed to fulfill individual assignment for IMD318</p>
+<p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
+</footer>
+
+<script>
+  function updateLiveTime() {
+    const now = new Date();
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZoneName: 'short'
+    };
+    document.getElementById('live-timezone').textContent = now.toLocaleString('en-US', options);
+  }
+  updateLiveTime();
+  setInterval(updateLiveTime, 1000);
+</script>
+</body>
+</html>

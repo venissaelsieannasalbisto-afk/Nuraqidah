@@ -1,0 +1,107 @@
+<html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Abby | Education</title>
+<link rel="icon" type="image/png" href="sakura.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<div id="live-timezone" style="text-align: center; padding: 5px 0; font-size: 0.9em;"></div>
+<div class="nav">
+<a class="logo" href="index.html">The World of Abby ♡</a>
+
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT ME</a>
+<a href="hobbies.html">HOBBIES</a>
+<a class="active" href="education.html">EDUCATION</a>
+<a href="experience.html">EXPERIENCE</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+</div></header>
+
+<section class="page-head">
+<p class="eyebrow">MY LEARNING JOURNEY</p>
+<h1>My <span>Education ♡</span></h1>
+<p>Every step in my education has helped shape who I am today.</p>
+</section>
+
+<main class="wrap">
+<div class="center">
+<p class="eyebrow">FROM SCHOOL TO UNIVERSITY</p>
+<h2>My Academic Journey </h2>
+<p>Here is a look at the educational journey that has brought me to where I am today.</p>
+</div>
+
+<div class="timeline">
+<div class="edu-item">
+<div class="dot"></div>
+<div class="edu-card">
+<span class="year">PRIMARY EDUCATION</span>
+<h2>Sekolah Kebangsaan Rancangan Perumahan Rakyat (SK RPR)</h2>
+<p>My primary school journey, where I built my basic knowledge, learned important values and made early memories as a student.</p>
+</div>
+</div>
+
+<div class="edu-item">
+<div class="dot"></div>
+<div class="edu-card">
+<span class="year">SECONDARY EDUCATION</span>
+<h2>Sekolah Menengah Kebangsaan Semerah Padi</h2>
+<p>During my secondary school years, I continued developing my knowledge, skills and confidence while gaining new experiences.</p>
+</div>
+</div>
+
+<div class="edu-item">
+<div class="dot"></div>
+<div class="edu-card">
+<span class="year">HIGHER EDUCATION · CURRENT</span>
+<h2>Universiti Teknologi MARA (UiTM), Kota Samarahan</h2>
+<p><strong>Programme:</strong> Diploma in Information Management</p>
+<p><strong>Current semester:</strong> Semester 5</p>
+<p>My university journey allows me to gain knowledge and practical skills in Information Management, including the organisation, management and preservation of information.</p>
+</div>
+</div>
+</div>
+
+<div class="closing">
+<p>"Learning is a journey, and every step is worth celebrating. ♡"</p>
+</div>
+</main>
+
+<footer>
+<p><strong>One step closer to my dreams ♡</strong></p>
+
+
+<p>This website is developed to fulfill individual assignment for IMD318</p>
+<p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
+</footer>
+
+<script>
+  function updateLiveTime() {
+    const now = new Date();
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      timeZoneName: 'short'
+    };
+    document.getElementById('live-timezone').textContent = now.toLocaleString('en-US', options);
+  }
+  updateLiveTime();
+  setInterval(updateLiveTime, 1000);
+</script>
+
+</body>
+</html>
